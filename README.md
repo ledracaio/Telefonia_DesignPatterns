@@ -2,13 +2,7 @@
 
 ---
 
-[![Desenvolvido por Caio Augusto Ledra](https://img.shields.io/badge/Desenvolvido%20por-Caio%20Augusto%20Ledra-007ACC?style=flat-square)](https://github.com/CaioAugustoLedra)  
-[![Linguagem: PHP](https://img.shields.io/badge/Linguagem-PHP-777BB4?style=flat-square&logo=php)](https://www.php.net/)  
-[![Gerenciador: Composer](https://img.shields.io/badge/Gerenciador-Composer-885630?style=flat-square&logo=composer)](https://getcomposer.org/)  
-[![Testes: PHPUnit](https://img.shields.io/badge/Testes-PHPUnit-6E4C8D?style=flat-square&logo=php)](https://phpunit.de/)  
-[![Design Patterns](https://img.shields.io/badge/Design%20Patterns-Strategy%20%7C%20Decorator%20%7C%20Observer-2C8EBB?style=flat-square)](https://refactoring.guru/design-patterns)  
-[![Status: Concluído](https://img.shields.io/badge/Status-Concluído-brightgreen?style=flat-square)]()  
-[![Compatibilidade: Termux/Linux](https://img.shields.io/badge/Compatibilidade-Termux%20%7C%20Linux-blue?style=flat-square)]() 
+[![Desenvolvido por Caio Augusto Ledra](https://img.shields.io/badge/Desenvolvido%20por-Caio%20Augusto%20Ledra-007ACC?style=flat-square)](https://github.com/CaioAugustoLedra)  [![Linguagem: PHP](https://img.shields.io/badge/Linguagem-PHP-777BB4?style=flat-square&logo=php)](https://www.php.net/)  [![Gerenciador: Composer](https://img.shields.io/badge/Gerenciador-Composer-885630?style=flat-square&logo=composer)](https://getcomposer.org/)  [![Testes: PHPUnit](https://img.shields.io/badge/Testes-PHPUnit-6E4C8D?style=flat-square&logo=php)](https://phpunit.de/)  [![Design Patterns](https://img.shields.io/badge/Design%20Patterns-Strategy%20%7C%20Decorator%20%7C%20Observer-2C8EBB?style=flat-square)](https://refactoring.guru/design-patterns)  
 
 ---
 
