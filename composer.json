@@ -1,0 +1,16 @@
+{
+  "name": "caio/telefonia-trabalho04",
+  "description": "Trabalho 04 - Design Patterns (Telefonia) - Strategy, Decorator, Observer + Singleton infra",
+  "type": "project",
+  "require": {
+    "php": ">=8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Telefonia\\": "src/"
+    }
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^9.5"
+  }
+}
